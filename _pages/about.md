@@ -80,7 +80,8 @@ Siyuan Gao, **Shuheng Hu**, Zhao Wang, Yumei Luo, Fangyu Wu
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">preprint</div><img src='images/muse.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-MuseBench: A Comprehensive Benchmark for Multimodal Cultural Understanding of Chinese Museum Artifacts [[paper]](https://openreview.net/pdf?id=IsuJ4GBCoe) [[code]](https://github.com/JianZhang24/ArtiMuse)
+MuseBench: A Comprehensive Benchmark for Multimodal Cultural Understanding of Chinese Museum Artifacts 
+<!-- [[paper]](https://openreview.net/pdf?id=IsuJ4GBCoe) [[code]](https://github.com/JianZhang24/ArtiMuse) -->
 
 Jian Zhang, Junyi Guo, **Shuheng Hu**, Jiutian Chang, Qiufeng Wang, Fangyu Wu
 
