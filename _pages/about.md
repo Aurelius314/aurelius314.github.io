@@ -44,7 +44,7 @@ Please don't hesitate to reach out if you'd like to discuss research collaborati
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026</div><img src='images/CLAIR.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-Multimodal Boolean Logic Culture Retrieval [[paper]](https://openreview.net/forum?id=STuP23xN5l#discussion) [[code]](https://github.com/JianZhang24/Culti2.0)
+Multimodal Boolean Logic Culture Retrieval [[paper]](https://aclanthology.org/2026.findings-emnlp.1747.pdf) [[code]](https://github.com/JianZhang24/Culti2.0)
 
 Jian Zhang, **Shuheng Hu**, Jiutian Chang, Junyi Guo, Huanda Lu, Qiufeng Wang, Fangyu Wu
 <!-- EMNLP Findings, 2026 -->
