@@ -28,10 +28,10 @@ My research interests lie in **reasoning, self-improving, and human-centered AI 
 
 Please don't hesitate to reach out if you'd like to discuss research collaborations, share ideas, or simply chat and connect!
 
-# 🔥 News
+<!-- # 🔥 News
 - *2026.8*: &nbsp;🎉 One paper is accepted by EMNLP 2026 Findings!
 - *2026.6*: &nbsp;🎉 One paper is accepted by MobileHCI 2026!
-- *2025.11*: &nbsp;🎉 One paper is accepted by Brain Inspired Cognitive Systems (BICS), 2025!
+- *2025.11*: &nbsp;🎉 One paper is accepted by Brain Inspired Cognitive Systems (BICS), 2025! -->
 
 # 📝 Papers 
 
@@ -55,7 +55,7 @@ Jian Zhang, **Shuheng Hu**, Jiutian Chang, Junyi Guo, Huanda Lu, Qiufeng Wang, F
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">MobileHCI 2026</div><img src='images/movemate.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-MoveMate: Supporting Video-Guided Workouts through Motion Visual Analysis and Multi-Device Guidance [[paper]](https://programs.sigchi.org/mobilehci/2026/program/content/263573) [[code]](https://github.com/Aurelius314/MoveMate)
+MoveMate: Supporting Video-Guided Workouts through Motion Visual Analysis and Multi-Device Guidance [[paper]](https://dl.acm.org/doi/full/10.1145/3821668) [[code]](https://github.com/Aurelius314/MoveMate)
 
 Yihan Liu, Anqi Xie, **Shuheng Hu**, Yong Yue, Yu Liu
 <!-- ACM International Conference on Mobile Human-Computer Interaction (MobileHCI), 2026. -->
@@ -66,8 +66,8 @@ Yihan Liu, Anqi Xie, **Shuheng Hu**, Yong Yue, Yu Liu
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">BICS 2025</div><img src='images/bics.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-Cross-Subject EEG Emotion Recognition via Adaptive Representation and Attention Fusion \[paper\] [[code]](https://github.com/Aurelius314/emotion-recognition)
-<!-- (https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf) -->
+Cross-Subject EEG Emotion Recognition via Adaptive Representation and Attention Fusion [[paper]](https://link.springer.com/chapter/10.1007/978-981-92-3586-5_3) [[code]](https://github.com/Aurelius314/emotion-recognition)
+
 
 Siyuan Gao, **Shuheng Hu**, Zhao Wang, Yumei Luo, Fangyu Wu
 <!-- brain inspired cognitive systems (BICS), 2025 -->
