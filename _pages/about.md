@@ -20,9 +20,9 @@ redirect_from:
 Hi there! 👋 I’m Shuheng Hu (胡书恒), a final-year Information and Computing Science undergraduate student at Xi’an Jiaotong-Liverpool University, advised by [Dr. Zhiguang Cao](https://zhiguangcaosg.github.io/) and [Dr. Haiyang Zhang](https://scholar.xjtlu.edu.cn/en/persons/HaiyangZhang/).
 
 My research interests lie in **reasoning, self-improving, and human-centered AI systems**, with a focus on:
-- Generalizable representation learning for multimodal reasoning
-- Recursive self-improvement and trustworthy reasoning in autonomous agents
-- Adaptive interaction mechanisms for human-AI collaboration
+- Trustworthy recursive self-improvement: refining agents' behavior through experience while remaining evidence-grounded
+- Generalizable representation learning for robust multimodal reasoning through empirical and theoretical methods
+- Adaptive interaction mechanisms for human-computer interaction, human-AI collaboration and mobile computing
 
 <!-- algorithmic foundations of multimodal large models and optimization problems. -->
 
@@ -74,17 +74,6 @@ Siyuan Gao, **Shuheng Hu**, Zhao Wang, Yumei Luo, Fangyu Wu
 
 <!-- [**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
-</div>
-</div>
-
-<!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">preprint</div><img src='images/muse.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-MuseBench: A Comprehensive Benchmark for Multimodal Cultural Understanding of Chinese Museum Artifacts 
-<!-- [[paper]](https://openreview.net/pdf?id=IsuJ4GBCoe) [[code]](https://github.com/JianZhang24/ArtiMuse) -->
-
-<!-- Jian Zhang, Junyi Guo, **Shuheng Hu**, Jiutian Chang, Qiufeng Wang, Fangyu Wu --> -->
-
 </div>
 </div>
 

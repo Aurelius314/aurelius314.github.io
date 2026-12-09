@@ -24,7 +24,7 @@ author:
   name             : "Shuheng Hu"
   avatar           : "images/shuheng_profile.jpg"
   bio              : "Student & Researcher @ XJTLU"
-  location         : "Suzhou, China"
+  # location         : "Suzhou, China"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=wyU9h70AAAAJ&hl=en"
